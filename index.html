@@ -4,6 +4,7 @@
         <meta charset="utf-8">
         <title>Hotel Company Website</title>
         <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
     </head>
     <body>
         <nav>
@@ -14,19 +15,62 @@
             <a href="#Testimonials">Testimonials</a>
             <a href="#Contact">Contact</a>
         </nav>
-        <header class="header1" id="home">
+        <header class="header1" id="Home">
             <div class="header-frame">
                 <p class="header-location">FORT LAUDERDALE</p>
                 <h1 class="header-title">Broward Villas</h1>
                 <div class="header-subtitle-row">
                     <span class="line"></span>
-                    <p class="header-subtitle">A Countryside Getaway</p>
+                    <p class="header-subtitle" id="tagline">A Countryside Getaway</p>
                     <span class="line"></span>
                 </div> 
                 <a href="#contact" class="header-btn">Book Your Stay Now!</a>
             </div>
         </header>
-
+        <section class="about-section" id="About">
+            <h2>Experience a serene retreat surrounded by nature and grandeur.</h2>
+            <div class="illustration-row">
+                <img src="img/tree.png" alt="Tree illustration">
+                <img src="img/houses.svg" alt="Villa illustration">
+                <img src="img/tree.png" alt="Tree illustration">
+            </div>
+            <p>What's special about your product, service, or company? Use this space to highlight the things that set you apart from your competition, whether it's a special feature, a unique philosophy, or awards and recognition that you have received. Think of this as your elevator pitch to get the reader's attention.
+            </p>
+        </section>
+        <section class="villas-section" id="Villas">
+            <h2>Villas</h2>
+            <div class="villas-grid">
+                <article class="villa-card">
+                    <img src="img/villas1.jpg" alt="Patio with white curtains">
+                    <h3><strong>Garden Villa</strong></h3>
+                    <p class="price">starts at $239/night</p>
+                    <p class="details">Max 3 Guests<br>1 Queen or 2 Twin Beds</p>
+                </article>
+                <article class="villa-card">
+                    <img src="img/villas2.jpg" alt="Courtyard with green bench">
+                    <h3><strong>Courtyard Villa</strong></h3>
+                    <p class="price">starts at $339/night</p>
+                    <p class="details">Max 5 Guests<br>2 Queen or 3 Twin Beds</p>
+                </article>
+                <article class="villa-card">
+                    <img src="img/villas3.webp" alt="Poolside with artifical ivy wall">
+                    <h3><strong>2-BR Poolside Villa</strong></h3>
+                    <p class="price"><strong>starts at $399/night</strong></p>
+                    <p class="details">Max 5 Guests<br>2 King or 3 Queen Beds</p>
+                </article>
+            </div>
+        </section>
+        <section class="villa-spotlight">
+            <div class="spotlight-text">
+                <h2>Garden Villa</h2>
+                <span class="divider"></span>
+                <p>Showcase the best your property has to offer by highlighting one of your accommodations. Add a flattering photo, then describe the room's best feature.
+                </p>
+            </div>
+            <div class="spotlight-image">
+                <img src="img/villas1.jpg" alt="Open patio with white curtains">
+            </div>
+        </section>
         <footer>
         <hr>
         &copy; Diego Vasquez || Final Project 2026

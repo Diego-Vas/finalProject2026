@@ -293,53 +293,107 @@ nav a:hover {
 /* Villas spotlight 1 CSS */
 
 .villa-spotlight {
-  display: grid;
-  grid-template-columns: 1fr 1fr; 
-  min-height: 75vh;
-  background-color: #fffdf0;
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    min-height: 75vh;
+    background-color: #fffdf0;
 }
 
 .spotlight-text {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 4rem 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 3rem;
 }
 
 .spotlight-text h2 {
-  font-family: Georgia, "Playfair Display", serif;
-  font-size: clamp(2.25rem, 4vw, 3.25rem);
-  font-weight: 400;
-  color: #5e2758; 
-  margin: 0;
+    font-family: Georgia, "Playfair Display", serif;
+    font-size: clamp(2.25rem, 4vw, 3.25rem);
+    font-weight: 400;
+    color: #5e2758; 
+    margin: 0;
 }
 
 .spotlight-text .divider {
-  width: 140px;
-  height: 1px;
-  background-color: #5e2758;
-  margin: 1.75rem 0;
+    width: 140px;
+    height: 1px;
+    background-color: #5e2758;
+    margin: 1.75rem 0;
 }
 
 .spotlight-text p {
-  font-family: villas;
-  font-size: 1.05rem;
-  line-height: 1.65;
-  color: #4a2045;
-  max-width: 440px;
-  margin: 0;
+    font-family: villas;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: #4a2045;
+    max-width: 440px;
+    margin: 0;
 }
 
 .spotlight-image {
-  width: 100%;
-  height: 100%;
+    width: 100%;
+    height: 100%;
 }
 
 .spotlight-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover; 
-  display: block;    
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;    
+}
+
+/* gallery villas section with CSS */
+
+.villa-gallery {
+    background-color: #b195aa; 
+    color: #ffffff;
+    padding: 5.5rem 2rem;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.gallery-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.gallery-col img {
+    width: 100%;
+    aspect-ratio: 4 / 5; 
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-col p {
+    font-family: villas;
+    font-size: 1.25rem;
+    line-height: 1.6;
+    max-width: 420px;
+    color: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+}
+
+/* Spacing between the image and caption in each column */
+
+.left-col img {
+    margin-bottom: 2.5rem;
+}
+
+.left-col p {
+    margin: 0;
+}
+
+.right-col p {
+    margin: 0 0 2.5rem;
 }
